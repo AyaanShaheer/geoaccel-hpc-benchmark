@@ -14,20 +14,6 @@ from src.cpu_baseline import ALPHA, init_grid
 
 
 def run_cupy(n: int, steps: int) -> tuple[np.ndarray, dict]:
-    import os
-    prev_cuda_path = os.environ.get("CUDA_PATH")
-    if not prev_cuda_path and Path("/usr/include/cuda_runtime.h").exists():
-        os.environ["CUDA_PATH"] = "/usr"
-    try:
-        return _run_cupy_impl(n, steps)
-    finally:
-        if prev_cuda_path is None:
-            os.environ.pop("CUDA_PATH", None)
-        else:
-            os.environ["CUDA_PATH"] = prev_cuda_path
-
-
-def _run_cupy_impl(n: int, steps: int) -> tuple[np.ndarray, dict]:
     import cupy as cp
 
     # Warm up CuPy elementwise kernel compilation on a tiny grid

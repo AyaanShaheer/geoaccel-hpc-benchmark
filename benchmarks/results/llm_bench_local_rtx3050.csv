@@ -1,0 +1,6 @@
+model,mode,device,batch_size,max_new_tokens,generated_tokens,load_sec,elapsed_sec,tokens_per_sec,ms_per_prompt,peak_vram_mb
+Qwen/Qwen2.5-0.5B-Instruct,cpu_fp32,CPU,1,64,64,11.8,8.9107,7.18,8910.7,0.0
+Qwen/Qwen2.5-0.5B-Instruct,gpu_fp16,NVIDIA GeForce RTX 3050 Laptop GPU,1,64,64,2.41,2.319,27.6,2319.04,961.9
+Qwen/Qwen2.5-0.5B-Instruct,gpu_fp16,NVIDIA GeForce RTX 3050 Laptop GPU,4,64,256,2.41,2.2092,115.88,552.3,972.7
+Qwen/Qwen2.5-0.5B-Instruct,gpu_int4_nf4,NVIDIA GeForce RTX 3050 Laptop GPU,1,64,64,15.66,2.7055,23.66,2705.52,448.0
+Qwen/Qwen2.5-0.5B-Instruct,gpu_int4_nf4,NVIDIA GeForce RTX 3050 Laptop GPU,4,64,256,15.66,3.495,73.25,873.74,459.2
