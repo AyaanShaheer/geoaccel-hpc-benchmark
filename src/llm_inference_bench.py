@@ -76,7 +76,7 @@ def benchmark_mode(
         model.to("cpu")
         device_label = "CPU"
     elif mode == "gpu_fp16":
-        model = AutoModelForCausalLM.from_pretrained(model_id, **_dtype_kwarg(torch.float16))
+        model = AutoModelForCausalLM.from_pretrained(model_id, low_cpu_mem_usage=True, **_dtype_kwarg(torch.float16))
         model.to("cuda")
         device_label = torch.cuda.get_device_name(0)
     elif mode == "gpu_int4_nf4":
