@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use GeoAccel or its benchmarking suite, please cite it using these metadata."
+title: "GeoAccel: GPU-Accelerated Scientific Simulation & LLM Inference Benchmark Suite"
+type: software
+version: "0.1.0"
+date-released: "2026-12-28"
+license: MIT
+repository-code: "https://github.com/AyaanShaheer/geoaccel-hpc-benchmark"
+authors:
+  - family-names: "Shaheer"
+    given-names: "Ayaan"
+keywords:
+  - "high-performance-computing"
+  - "gpu-computing"
+  - "cuda"
+  - "openmp"
+  - "scientific-computing"
+  - "llm-inference"
+  - "research-software-engineering"
+  - "fair-software"
