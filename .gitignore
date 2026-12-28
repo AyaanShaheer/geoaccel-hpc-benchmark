@@ -6,6 +6,5 @@ build/
 *.o
 *.nsys-rep
 *.ncu-rep
-benchmarks/results/*.csv
-benchmarks/results/*.png
 .DS_Store
+*.qdstrm

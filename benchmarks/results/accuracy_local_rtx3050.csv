@@ -1,0 +1,7 @@
+backend,grid_size,steps,max_abs_error,rmse,status
+cpp_openmp_1t,512,100,7.629e-06,1.392e-07,PASS
+cpp_openmp_max,512,100,7.629e-06,1.392e-07,PASS
+python_cupy,512,100,7.704e-34,2.194e-36,PASS
+python_numba,512,100,7.629e-06,1.392e-07,PASS
+cuda_naive,512,100,7.629e-06,1.392e-07,PASS
+cuda_shared,512,100,7.629e-06,1.392e-07,PASS
