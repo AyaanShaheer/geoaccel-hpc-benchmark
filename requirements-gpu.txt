@@ -1,0 +1,7 @@
+-r requirements-cpu.txt
+numba>=0.60
+transformers>=4.46
+accelerate>=1.0
+bitsandbytes>=0.45
+# Install PyTorch + matching CuPy for your cluster CUDA toolkit, e.g. CUDA 12.x or 13.0:
+# pip install torch cupy-cuda12x

@@ -3,6 +3,8 @@ import subprocess
 from pathlib import Path
 import numpy as np
 import pytest
+
+pytestmark = pytest.mark.gpu
 from src.cpu_baseline import run_simulation
 
 

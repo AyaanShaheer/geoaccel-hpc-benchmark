@@ -1,5 +1,7 @@
 import numpy as np
 import pytest
+
+pytestmark = pytest.mark.gpu
 from src.cpu_baseline import run_simulation
 from src.gpu_python import run_cupy, run_numba
 

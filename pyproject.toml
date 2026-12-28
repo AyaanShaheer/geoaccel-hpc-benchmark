@@ -1,0 +1,16 @@
+[project]
+name = "geoaccel-hpc-benchmark"
+version = "0.1.0"
+description = "CPU-to-GPU 2D spatial diffusion and LLM inference benchmark suite for HPC workflows"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = [
+    "gpu: tests requiring an NVIDIA CUDA GPU",
+]
+
+[tool.ruff]
+line-length = 110
+target-version = "py312"
