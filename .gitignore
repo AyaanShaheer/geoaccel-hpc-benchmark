@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+*.out
+*.o
+*.nsys-rep
+*.ncu-rep
+benchmarks/results/*.csv
+benchmarks/results/*.png
+.DS_Store
